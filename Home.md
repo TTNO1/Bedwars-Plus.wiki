@@ -22,3 +22,6 @@ Bedwars Plus is a free [bedwars](https://hypixel.fandom.com/wiki/Bed_Wars) plugi
 [Home](https://github.com/TTNO1/Bedwars-Plus/wiki/Home/)<br>
 [Setup](https://github.com/TTNO1/Bedwars-Plus/wiki/Setup/)<br>
 [Commands and Permissions](https://github.com/TTNO1/Bedwars-Plus/wiki/Commands/)<br>
+
+Dependencies:
+

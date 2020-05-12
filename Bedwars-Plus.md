@@ -1,5 +1,6 @@
 ###### By TTNO1
 
+<br>
 Bedwars Plus is a free [bedwars](https://hypixel.fandom.com/wiki/Bed_Wars) plugin intended to bring Bedwars to Minecraft servers large and small. Bedwars Plus in constantly being updated to fix bugs, add features requested by you, and work with the latest versions of Minecraft. Bedwars Plus allows you to create multiple Bedwars games with different maps, custom teams, and much more.
 
 ### Features
@@ -14,10 +15,9 @@ Bedwars Plus is a free [bedwars](https://hypixel.fandom.com/wiki/Bed_Wars) plugi
   * Kills
   * Wins
   * Beds Destroyed
+<br>
 
 ## Table of Contents
-[Home](https://github.com/TTNO1/Bedwars-Plus/wiki/Home/)
-
-[Setup](https://github.com/TTNO1/Bedwars-Plus/wiki/Setup/)
-
-[Commands and Permissions](https://github.com/TTNO1/Bedwars-Plus/wiki/Commands/)
+[Home](https://github.com/TTNO1/Bedwars-Plus/wiki/Home/)<br>
+[Setup](https://github.com/TTNO1/Bedwars-Plus/wiki/Setup/)<br>
+[Commands and Permissions](https://github.com/TTNO1/Bedwars-Plus/wiki/Commands/)<br>

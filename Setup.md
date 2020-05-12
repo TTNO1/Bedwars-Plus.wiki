@@ -1,0 +1,1 @@
+A "game" in Bedwars Plus is an instance of Bedwars that has its own world, teams, generators, etc. Each game must have its own world where players will play Bedwars, this world cannot be your main world so [Multiverse-Core](https://dev.bukkit.org/projects/multiverse-core) is required for Bedwars Plus to work.

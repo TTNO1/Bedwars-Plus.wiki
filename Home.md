@@ -1,6 +1,21 @@
 # Bedwars Plus
-By TTNO1
+###### By TTNO1
 
 Bedwars Plus is a free [bedwars](https://hypixel.fandom.com/wiki/Bed_Wars) plugin intended to bring Bedwars to Minecraft servers large and small. Bedwars Plus in constantly being updated to fix bugs, add features requested by you, and work with the latest versions of Minecraft. Bedwars Plus allows you to create multiple Bedwars games with different maps, custom teams, and much more.
 
-## Features
+### Features
+* GUI Villager Item Shop (with custom items)
+* GUI Villager Team Upgrade Shop
+* Customizable Teams
+* Unlimited Teams
+* Unlimited Players Per Team
+* Customizable Tiering for Diamond/Emerald Generators
+* Automatic Map Reset
+* YAML Player Statistics
+  * Kills
+  * Wins
+  * Beds Destroyed
+
+## Table of Contents
+[Home](https://github.com/TTNO1/Bedwars-Plus/wiki/Home/)
+[Commands and Permissions](https://github.com/TTNO1/Bedwars-Plus/wiki/Commands/)

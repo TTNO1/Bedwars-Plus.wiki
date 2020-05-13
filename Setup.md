@@ -18,13 +18,13 @@ The next step in setting up a game is the "lobby" and "lobby entity". The lobby 
 
 `/bw setlobby [Game Name]`
 
-Example:
+Example:<br>
 `/bw setlobby mygame`
 
 To set the lobby entity the process is almost the same, stand where you want the villager to be and use the `setlobbyentity` command.
 
 `/bw setlobbyentity [Game Name] [Villager Name]`
 
-Example:
-`/bw setlobbyentity mygame Bedwars-4v4v4v4`
-The villager will have a custom name of "Bedwars-4v4v4v4".
+Example:<br>
+`/bw setlobbyentity mygame Bedwars-4v4v4v4`<br>
+The villager will have a custom name of "Bedwars-4v4v4v4". The villager is invulnerable, does not have gravity, will not walk away, and has collisions disabled, however as you may know in order for no collisions to work both entities must have collisions disabled.

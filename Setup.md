@@ -35,5 +35,5 @@ The queue location is where players are teleported when they join the game. Here
 
 `/bw setqueue [Game Name]`
 
-Example:
+Example:<br>
 `/bw setqueue mygame`

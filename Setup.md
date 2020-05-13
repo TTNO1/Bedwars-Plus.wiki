@@ -17,3 +17,14 @@ In our example we will make a game called "mygame" with 4 players per team and t
 The next step in setting up a game is the "lobby" and "lobby entity". The lobby is the place that players are teleported to after the game is over or if they leave a game. The lobby entity is a villager that players can click on to join the game. To set the lobby, stand where you want it to be and use the `setlobby` command.
 
 `/bw setlobby [Game Name]`
+
+Example:
+`/bw setlobby mygame`
+
+To set the lobby entity the process is almost the same, stand where you want the villager to be and use the `setlobbyentity` command.
+
+`/bw setlobbyentity [Game Name] [Villager Name]`
+
+Example:
+`/bw setlobbyentity mygame Bedwars-4v4v4v4`
+The villager will have a custom name of "Bedwars-4v4v4v4".

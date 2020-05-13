@@ -28,3 +28,12 @@ To set the lobby entity the process is almost the same, stand where you want the
 Example:<br>
 `/bw setlobbyentity mygame Bedwars-4v4v4v4`<br>
 The villager will have a custom name of "Bedwars-4v4v4v4". The villager is invulnerable, does not have gravity, will not walk away, and has collisions disabled, however as you may know in order for no collisions to work both entities must have collisions disabled.
+
+### Queue
+
+The queue location is where players are teleported when they join the game. Here they will wait for the queue to be full, at which point the game will start after 10 seconds. To set the queue location, stand where you want it to be and use the `setqueue` command.
+
+`/bw setqueue [Game Name]`
+
+Example:
+`/bw setqueue mygame`

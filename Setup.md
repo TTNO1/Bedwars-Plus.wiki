@@ -5,7 +5,7 @@ A "game" in Bedwars Plus is an instance of Bedwars that has its own world, teams
 ### New Game
 
 Once you have a world for your Bedwars game, make sure that you are in that world and use the `newgame` command. This command takes 3 arguments: the name of the game, the number of players per team in that game, and the duration of that game.<br>
-`/bedwars newgame [Game Name] [# of PLayers Per Team] [Game Duration]`<br>
+`/bedwars newgame [Game Name] [# of Players Per Team] [Game Duration]`<br>
 
 The game duration is a decimal where the whole numbers are the minutes and the decimals are the seconds. Example: 17.3 = 17:30 (min:sec)<br>
 

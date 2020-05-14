@@ -40,4 +40,12 @@ Example:<br>
 
 ### Teams
 
-To add a team to your bedwars game use the 
+To add a team to your Bedwars game use the `addteam` command. This command takes 3 arguments, the game name, the team name, this is the name that will display on the scoreboard and chat messages, and the team color, this is a wool color that will be used for blocks, armor, nametags, etc.
+
+`/bw addteam [Game Name] [Team Name] [Team Color]`
+
+Example:<br>
+`/bw addteam mygame Blue light_blue`<br>
+**Note:** Spaces in color names should be an underscore.
+
+Each team has its own spawn, generator, bed, and upgrade shop. To set each of these use the following commands.

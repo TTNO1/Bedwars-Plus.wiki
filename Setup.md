@@ -48,4 +48,34 @@ Example:<br>
 `/bw addteam mygame Blue light_blue`<br>
 **Note:** Spaces in color names should be an underscore.
 
-Each team has its own spawn, generator, bed, and upgrade shop. To set each of these use the following commands.
+Each team has its own spawn, generator, bed, and upgrade shop. To set each of these use the following commands.<br>
+**Note:** All of these commands use the location you are at when you use them.
+
+* #### Spawn
+
+`/bw setspawn [Game Name] [Team Name]`
+
+Example:<br>
+`/bw setspawn mygame Blue`
+
+* #### Generator
+
+`/bw setteamgenerator [Game Name] [Team Name]`
+
+Example:<br>
+`/bw setteamgenerator mygame Blue`
+
+* #### Bed
+
+`/bw setbed [Game Name] [Team Name]`
+
+Example:<br>
+`/bw setbed mygame Blue`<br>
+**Note:** The bed foot is where you are standing and the head is placed in the direction you are facing.
+
+* #### Upgrade Shop
+
+`/bw setteamupgrade [Game Name] [Team Name]`
+
+Example:<br>
+`/bw setteamupgrade mygame Blue`

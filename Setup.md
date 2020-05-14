@@ -93,7 +93,7 @@ The name of the generator does not matter, it will not display anywhere, it is o
 
 ### Shops
 
-Shops are villagers that players can click on to open a GUI shop where they can buy items. Shops are not specific to teams however they are usually found in a team's island. To create a shop use the `setshop` command. The shop will be created at your location when you execute this command.
+Shops are villagers that players can click on to open a GUI shop where they can buy items. Shops are not specific to teams however they are usually found in a team's island. The villager is invulnerable and will not walk away, however it can be pushed around by players. To create a shop use the `setshop` command. The shop will be created at your location when you execute this command.
 
 `/bedwars setshop [Game Name] [Shop Name]`
 

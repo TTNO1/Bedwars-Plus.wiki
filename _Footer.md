@@ -1,1 +1,1 @@
-Bedwars Plus+ by TTNO1
+Bedwars Plus+ by TTNO1 [SpigotMc Resource Link]

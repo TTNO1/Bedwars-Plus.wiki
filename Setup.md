@@ -37,3 +37,7 @@ The queue location is where players are teleported when they join the game. Here
 
 Example:<br>
 `/bw setqueue mygame`
+
+### Teams
+
+To add a team to your bedwars game use the 

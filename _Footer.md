@@ -1,1 +1,1 @@
-<span style="color:red;">Bedwars</span>
+<span style="color:red; !important">Bedwars</span>

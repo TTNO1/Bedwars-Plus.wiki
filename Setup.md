@@ -80,3 +80,7 @@ The Upgrade Shop is a villager that players can click on to open a GUI shop wher
 
 Example:<br>
 `/bw setteamupgrade mygame Blue`
+
+### Generators
+
+Generators will spawn either diamonds or emeralds throughout the map. To create a generator, use the `setgenerator` command.

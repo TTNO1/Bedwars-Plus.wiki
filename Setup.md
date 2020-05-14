@@ -88,5 +88,5 @@ Generators will spawn either diamonds or emeralds throughout the map. To create 
 `/bw setgenerator [Game Name] [Generator Name] [Generator Type - Diamond/Emerald]`
 
 Example:<br>
-`/bw setgenerator mygame diamond1 diamond`
+`/bw setgenerator mygame myDiamondGen1 diamond`<br>
 The name of the generator does not matter, it will not display anywhere, it is only so that you can reference the generator if you wish to remove it in the future.

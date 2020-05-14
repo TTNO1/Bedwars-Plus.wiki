@@ -90,3 +90,13 @@ Generators will spawn either diamonds or emeralds throughout the map. To create 
 Example:<br>
 `/bw setgenerator mygame myDiamondGen1 diamond`<br>
 The name of the generator does not matter, it will not display anywhere, it is only so that you can reference the generator if you wish to remove it in the future.
+
+### Shops
+
+Shops are villagers that players can click on to open a GUI shop where they can buy items. Shops are not specific to teams however they are usually found in a team's island. To create a shop use the `setshop` command. The shop will be created at your location when you execute this command.
+
+`/bedwars setshop [Game Name] [Shop Name]`
+
+Example:<br>
+`/bedwars setshop mygame blueShop`<br>
+The name of the shop does not matter, it will not display anywhere, it is only so that you can reference the shop if you wish to remove it in the future.

@@ -74,6 +74,7 @@ Example:<br>
 **Note:** The bed foot is where you are standing and the head is placed in the direction you are facing.
 
 * #### Upgrade Shop
+The Upgrade Shop is a villager that players can click on to open a GUI shop where they can buy upgrades for their team. This villager is invulnerable and will not walk away, however it can be pushed around by players.
 
 `/bw setteamupgrade [Game Name] [Team Name]`
 

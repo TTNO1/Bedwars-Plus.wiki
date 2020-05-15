@@ -1,1 +1,1 @@
-Bedwars Plus+ by TTNO1 [Download](https://www.spigotmc.org)
+Bedwars Plus by TTNO1 [Download](https://www.spigotmc.org)

@@ -12,4 +12,10 @@
 <tr><td>removeshop</td><td>/bw removeshop [Game Name] [Shop Name]</td><td>bedwars.removeshop</td><td>Removes the specified shop.</td></tr>
 <tr><td>setgenerator</td><td>/bedwars setgenerator [Game Name] [Generator Name] [Generator Type - Diamond/Emerald]</td><td>bedwars.setgenerator</td><td>Sets the location of a resource generator.</td></tr>
 <tr><td>removegenerator</td><td>/bw removegenerator [Game Name] [Generator Name]</td><td>bedwars.removegenerator</td><td>Removes the specified generator.</td></tr>
+<tr><td>setbed</td><td>/bw setbed [Game Name] [Team Name]</td><td>bedwars.setbed</td><td>Sets the bed location of the specified team.</td></tr>
+<tr><td>setqueue</td><td>/bw setqueue [Game Name]</td><td>bedwars.setqueue</td><td>Sets the queue location for the specified game.</td></tr>
+<tr><td>joingame</td><td>/bw joingame [Game Name]</td><td>bedwars.joingame</td><td>Joins the specified Bedwars game.</td></tr>
+<tr><td>leavegame</td><td>/bw leavegame [Game Name]</td><td>bedwars.leavegame</td><td>Leaves the specified Bedwars game.</td></tr>
+<tr><td>setlobbyentity</td><td>/bw setlobbyentity [Game Name] [Villager Name]</td><td>bedwars.setlobbyentity</td><td>Sets the location of the lobby villager with the given name.</td></tr>
+<tr><td>startgame</td><td>/bw startgame [Game Name]</td><td>bedwars.startgame</td><td>Force starts the game regardless of the queue.</td></tr>
 </table>

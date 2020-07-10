@@ -18,5 +18,6 @@
 <tr><td>leavegame</td><td>/bw leavegame [Game Name]</td><td>bedwars.leavegame</td><td>Leaves the specified Bedwars game.</td></tr>
 <tr><td>setlobbyentity</td><td>/bw setlobbyentity [Game Name] [Villager Name]</td><td>bedwars.setlobbyentity</td><td>Sets the location of the lobby villager with the given name.</td></tr>
 <tr><td>startgame</td><td>/bw startgame [Game Name]</td><td>bedwars.startgame</td><td>Force starts the game regardless of the queue.</td></tr>
+<tr><td>disablegame</td><td>/bw disablegame [Game Name]</td><td>bedwars.disablegame</td><td>Disables a game and prevents players from joining. If the game is active, it will be ended.</td></tr>
 <tr><td>help</td><td>/bw help</td><td>bedwars.help</td><td>Returns helpful info about Bedwars Plus.</td></tr>
 </table>
